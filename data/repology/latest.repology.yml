@@ -1,5 +1,5 @@
-- repo: kali_rolling
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: cgdb
   binnames:
     - cgdb
@@ -9,6 +9,19 @@
   status: newest
   maintainers:
     - sramacher@debian.org
+  categories:
+    - devel
+- repo: pardus_21
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.6.7
+  origversion: 0.6.7-2
+  status: outdated
+  maintainers:
+    - robertle@semistable.com
   categories:
     - devel
 - repo: deepin_25
@@ -24,6 +37,43 @@
     - sramacher@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: deepin_25
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: cgdb
@@ -37,98 +87,6 @@
     - robertle@semistable.com
   categories:
     - devel
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.6.7
-  origversion: 0.6.7-2
-  status: outdated
-  maintainers:
-    - robertle@semistable.com
-  categories:
-    - devel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: raspbian_stable
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: raspbian_testing
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: homebrew
-  srcname: cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: null
-  status: newest
-  summary: Curses-based interface to the GNU Debugger
-- repo: homebrew
-  srcname: cgdb
-  visiblename: cgdb
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Curses-based interface to the GNU Debugger
 - repo: alpine_3_17
   subrepo: main
   srcname: cgdb
@@ -324,16 +282,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: slackbuilds
-  srcname: development/cgdb
-  visiblename: development/cgdb
-  version: 0.8.0
-  origversion: null
-  status: newest
-  maintainers:
-    - urchlay@slackware.uk
-  categories:
-    - development
 - repo: alpine_3_24
   subrepo: main
   srcname: cgdb
@@ -465,6 +413,19 @@
     - robertle@semistable.com
   categories:
     - devel
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.6.7
+  origversion: 0.6.7-2
+  status: outdated
+  maintainers:
+    - robertle@semistable.com
+  categories:
+    - universe/devel
 - repo: debian_12
   subrepo: bookworm/main
   srcname: cgdb
@@ -517,17 +478,6 @@
     - sramacher@debian.org
   categories:
     - devel
-- repo: deepin_25
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
 - repo: epel_7
   srcname: cgdb
   visiblename: cgdb
@@ -664,6 +614,18 @@
     - GPL-2.0-only
   categories:
     - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-bp155.1.8
+  status: newest
+  summary: Curses debugger
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Development/Tools/Debuggers
 - repo: fedora_rawhide
   subrepo: development
   srcname: cgdb
@@ -724,6 +686,33 @@
   origversion: null
   status: newest
   summary: Console front-end to the GNU debugger
+- repo: homebrew
+  srcname: cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: null
+  status: newest
+  summary: Curses-based interface to the GNU Debugger
+- repo: homebrew
+  srcname: cgdb
+  visiblename: cgdb
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Curses-based interface to the GNU Debugger
+- repo: kali_rolling
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
 - repo: liguros_stable
   srcname: dev-debug/cgdb
   visiblename: dev-debug/cgdb
@@ -787,7 +776,7 @@
   maintainers:
     - nomaintainer@macports.org
   licenses:
-    - GPL-2
+    - GPL-2+
   categories:
     - devel
 - repo: mageia_10
@@ -851,20 +840,6 @@
   summary: Curses-based interface to the GNU Debugger
   licenses:
     - GPL-2.0-or-later
-- repo: solus
-  srcname: cgdb
-  binname: cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: null
-  status: newest
-  summary: Console front-end to the GNU debugger
-  maintainers:
-    - malfisya.dev@hotmail.com
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - programming.tools
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: cgdb
@@ -954,18 +929,6 @@
     - ports@openbsd.org
   categories:
     - devel
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-bp155.1.8
-  status: newest
-  summary: Curses debugger
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Development/Tools/Debuggers
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: cgdb
@@ -1005,45 +968,6 @@
   summary: Curses-based interface to the GNU Debugger
   licenses:
     - GPL-2.0-or-later
-- repo: pardus_21
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.6.7
-  origversion: 0.6.7-2
-  status: outdated
-  maintainers:
-    - robertle@semistable.com
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_2
   srcname: devel/cgdb
   binname: cgdb
@@ -1086,6 +1010,95 @@
   version: 0.8.0
   origversion: 0.8.0-1
   status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.6.7
+  origversion: 0.6.7-2
+  status: outdated
+  maintainers:
+    - robertle@semistable.com
+  categories:
+    - devel
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: raspbian_stable
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: raspbian_testing
+  subrepo: main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
+- repo: slackbuilds
+  srcname: development/cgdb
+  visiblename: development/cgdb
+  version: 0.8.0
+  origversion: null
+  status: newest
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - development
+- repo: solus
+  srcname: cgdb
+  binname: cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: null
+  status: newest
+  summary: Console front-end to the GNU debugger
+  maintainers:
+    - malfisya.dev@hotmail.com
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - programming.tools
 - repo: solus
   srcname: cgdb
   binname: cgdb-dbginfo
@@ -1143,19 +1156,6 @@
   summary: A lightweight curses (terminal-based) interface to the GNU Debugger (GDB)
   maintainers:
     - termux@github
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.6.7
-  origversion: 0.6.7-2
-  status: outdated
-  maintainers:
-    - robertle@semistable.com
-  categories:
-    - universe/devel
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: cgdb
