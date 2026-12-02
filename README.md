@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,855 · **Forks**: 198 · **Open issues**: 263 · **Contributors**: 35
+- **Stars**: 1,856 · **Forks**: 198 · **Open issues**: 263 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-02 | 6 | 1 | 1 | 4 | 2 | 0 |
-| 90d | 2026-09-02 | 6 | 1 | 1 | 4 | 2 | 1 |
-| last180d | 2026-06-04 | 6 | 1 | 2 | 4 | 2 | 1 |
-| 360d | 2025-12-06 | 6 | 1 | 4 | 5 | 2 | 2 |
-| last720d | 2024-12-11 | 6 | 1 | 5 | 7 | 7 | 2 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-03 | 6 | 1 | 1 | 4 | 2 | 0 |
+| 90d | 2026-09-03 | 6 | 1 | 1 | 4 | 2 | 1 |
+| last180d | 2026-06-05 | 6 | 1 | 2 | 4 | 2 | 1 |
+| 360d | 2025-12-07 | 6 | 1 | 4 | 5 | 2 | 2 |
+| last720d | 2024-12-12 | 6 | 1 | 5 | 7 | 7 | 2 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cgdb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:39:56Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:56:09Z._
