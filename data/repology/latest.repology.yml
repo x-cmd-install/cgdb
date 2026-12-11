@@ -1,16 +1,22 @@
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
+- repo: pld
+  srcname: cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: newest
+- repo: kali_rolling
+  subrepo: main
   srcname: cgdb
   binnames:
     - cgdb
   visiblename: cgdb
-  version: 0.6.7
-  origversion: 0.6.7-2build1
-  status: outdated
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
   maintainers:
-    - robertle@semistable.com
+    - sramacher@debian.org
   categories:
-    - universe/devel
+    - devel
 - repo: alpine_3_18
   subrepo: main
   srcname: cgdb
@@ -180,6 +186,19 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
+- repo: debian_14
+  subrepo: forky/main
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.8.0
+  origversion: 0.8.0-3
+  status: newest
+  maintainers:
+    - sramacher@debian.org
+  categories:
+    - devel
 - repo: alpine_3_24
   subrepo: main
   srcname: cgdb
@@ -300,6 +319,18 @@
   summary: Curses-based interface to the GNU Debugger
   licenses:
     - GPL-2.0-or-later
+- repo: pkgsrc_current
+  srcname: devel/cgdb
+  binname: cgdb
+  visiblename: devel/cgdb
+  version: 0.7.1
+  origversion: null
+  status: outdated
+  summary: Curses-based interface to the GNU Debugger (GDB)
+  maintainers:
+    - kamil@netbsd.org
+  categories:
+    - devel
 - repo: aur
   srcname: cgdb-git
   binname: cgdb-git
@@ -352,19 +383,6 @@
     - devel
 - repo: debian_13
   subrepo: trixie/main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
-- repo: debian_14
-  subrepo: forky/main
   srcname: cgdb
   binnames:
     - cgdb
@@ -633,19 +651,6 @@
   origversion: null
   status: rolling
   summary: Curses-based interface to the GNU Debugger
-- repo: kali_rolling
-  subrepo: main
-  srcname: cgdb
-  binnames:
-    - cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-3
-  status: newest
-  maintainers:
-    - sramacher@debian.org
-  categories:
-    - devel
 - repo: liguros_stable
   srcname: dev-debug/cgdb
   visiblename: dev-debug/cgdb
@@ -726,6 +731,18 @@
     - GPLv2
   categories:
     - Development/Other
+- repo: pkgsrc_2026_2
+  srcname: devel/cgdb
+  binname: cgdb
+  visiblename: devel/cgdb
+  version: 0.7.1
+  origversion: null
+  status: outdated
+  summary: Curses-based interface to the GNU Debugger (GDB)
+  maintainers:
+    - kamil@netbsd.org
+  categories:
+    - devel
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: cgdb
@@ -952,18 +969,6 @@
     - sramacher@debian.org
   categories:
     - devel
-- repo: pkgsrc_2026_2
-  srcname: devel/cgdb
-  binname: cgdb
-  visiblename: devel/cgdb
-  version: 0.7.1
-  origversion: null
-  status: outdated
-  summary: Curses-based interface to the GNU Debugger (GDB)
-  maintainers:
-    - kamil@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/cgdb
   binname: cgdb
@@ -976,24 +981,6 @@
     - kamil@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_current
-  srcname: devel/cgdb
-  binname: cgdb
-  visiblename: devel/cgdb
-  version: 0.7.1
-  origversion: null
-  status: outdated
-  summary: Curses-based interface to the GNU Debugger (GDB)
-  maintainers:
-    - kamil@netbsd.org
-  categories:
-    - devel
-- repo: pld
-  srcname: cgdb
-  visiblename: cgdb
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: newest
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: cgdb
@@ -1176,6 +1163,19 @@
   visiblename: cgdb
   version: 0.6.7
   origversion: 0.6.7-2
+  status: outdated
+  maintainers:
+    - robertle@semistable.com
+  categories:
+    - universe/devel
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: cgdb
+  binnames:
+    - cgdb
+  visiblename: cgdb
+  version: 0.6.7
+  origversion: 0.6.7-2build1
   status: outdated
   maintainers:
     - robertle@semistable.com
