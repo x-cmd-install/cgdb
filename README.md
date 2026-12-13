@@ -37,7 +37,7 @@ Total: **23,963** lines of code across **101** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,857 · **Forks**: 200 · **Open issues**: 263 · **Contributors**: 35
+- **Stars**: 1,856 · **Forks**: 200 · **Open issues**: 263 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **23,963** lines of code across **101** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-13 | 6 | 1 | 1 | 4 | 2 | 1 |
-| last180d | 2026-06-15 | 6 | 1 | 2 | 4 | 2 | 1 |
-| 360d | 2025-12-17 | 6 | 1 | 4 | 5 | 2 | 2 |
-| last720d | 2024-12-22 | 6 | 1 | 5 | 7 | 7 | 2 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-14 | 6 | 1 | 1 | 4 | 2 | 1 |
+| last180d | 2026-06-16 | 6 | 1 | 2 | 4 | 2 | 1 |
+| 360d | 2025-12-18 | 6 | 1 | 4 | 5 | 2 | 2 |
+| last720d | 2024-12-23 | 6 | 1 | 5 | 7 | 7 | 2 |
 
 ## Release assets
 
@@ -61,25 +61,6 @@ Total: **23,963** lines of code across **101** files in the top 5 languages.
 | [cgdb-0.8.0.tar.gz](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz) | 757.0 KiB | `native/unknown` |
 | [cgdb-0.8.0.tar.gz.md5](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz.md5) | 52 B | `other` |
 | [cgdb-0.8.0.tar.gz.sha1](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz.sha1) | 60 B | `other` |
-
-## Distribution status
-
-Reported by **106** distros on [repology.org](https://repology.org/project/cgdb). **84** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8.0` | ✅ latest |
-| Debian 14 | `0.8.0` | ✅ latest |
-| Debian 13 | `0.8.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.8.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.0` | ✅ latest |
-| Arch | `0.8.0` | ✅ latest |
-| Homebrew | `0.8.0` | ✅ latest |
-| Fedora rawhide | `0.8.0` | ✅ latest |
-| Nix unstable | `0.8.0` | ✅ latest |
-| Void | `0.8.0` | ✅ latest |
-| Alpine edge | `0.8.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.8.0` | ✅ latest |
 
 ## Improve this data
 
@@ -90,4 +71,4 @@ Install metadata for cgdb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:27Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:19:08Z._
