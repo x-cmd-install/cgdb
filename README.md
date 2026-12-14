@@ -24,6 +24,16 @@ Total: **23,963** lines of code across **101** files in the top 5 languages.
 | Sh | 246 | 50 | 51 | 6 |
 | Automake | 201 | 10 | 31 | 11 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.5 / 10**
+
+Lowest-scoring checks:
+
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/cgdb/cgdb>
@@ -47,12 +57,12 @@ Total: **23,963** lines of code across **101** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-14 | 6 | 1 | 1 | 4 | 2 | 1 |
-| last180d | 2026-06-16 | 6 | 1 | 2 | 4 | 2 | 1 |
-| 360d | 2025-12-18 | 6 | 1 | 4 | 5 | 2 | 2 |
-| last720d | 2024-12-23 | 6 | 1 | 5 | 7 | 7 | 2 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-15 | 6 | 1 | 1 | 4 | 2 | 1 |
+| last180d | 2026-06-17 | 6 | 1 | 2 | 4 | 2 | 1 |
+| 360d | 2025-12-19 | 6 | 1 | 4 | 5 | 2 | 2 |
+| last720d | 2024-12-24 | 6 | 1 | 5 | 7 | 7 | 2 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for cgdb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:19:08Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:08:43Z._
