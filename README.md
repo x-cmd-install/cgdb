@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 1 | 1 | 0 |
-| 90d | 2026-09-29 | 6 | 1 | 1 | 4 | 3 | 1 |
-| last180d | 2026-07-01 | 6 | 1 | 2 | 4 | 3 | 1 |
-| 360d | 2026-01-02 | 6 | 1 | 4 | 5 | 3 | 2 |
-| last720d | 2025-01-07 | 6 | 1 | 5 | 7 | 8 | 2 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 1 | 1 | 0 |
+| 90d | 2026-09-30 | 6 | 1 | 1 | 4 | 3 | 1 |
+| last180d | 2026-07-02 | 6 | 1 | 2 | 4 | 3 | 1 |
+| 360d | 2026-01-03 | 6 | 1 | 4 | 5 | 3 | 2 |
+| last720d | 2025-01-08 | 6 | 1 | 5 | 7 | 8 | 2 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 | [cgdb-0.8.0.tar.gz](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz) | 757.0 KiB | `native/unknown` |
 | [cgdb-0.8.0.tar.gz.md5](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz.md5) | 52 B | `other` |
 | [cgdb-0.8.0.tar.gz.sha1](https://github.com/cgdb/cgdb/releases/download/v0.8.0/cgdb-0.8.0.tar.gz.sha1) | 60 B | `other` |
-
-## Distribution status
-
-Reported by **106** distros on [repology.org](https://repology.org/project/cgdb). **83** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8.0` | ✅ latest |
-| Debian 14 | `0.8.0` | ✅ latest |
-| Debian 13 | `0.8.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.8.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.0` | ✅ latest |
-| Arch | `0.8.0` | ✅ latest |
-| Homebrew | `0.8.0` | ✅ latest |
-| Fedora rawhide | `0.8.0` | ✅ latest |
-| Nix unstable | `0.8.0` | ✅ latest |
-| Void | `0.8.0` | ✅ latest |
-| Alpine edge | `0.8.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.8.0` | ✅ latest |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for cgdb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:53:28Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:21:39Z._
