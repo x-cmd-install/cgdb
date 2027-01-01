@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 2 | 0 | 0 |
-| 90d | 2026-10-02 | 6 | 1 | 1 | 5 | 2 | 1 |
-| last180d | 2026-07-04 | 6 | 1 | 2 | 5 | 2 | 1 |
-| 360d | 2026-01-05 | 6 | 1 | 3 | 6 | 2 | 2 |
-| last720d | 2025-01-10 | 6 | 1 | 5 | 8 | 7 | 2 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 2 | 0 | 0 |
+| 90d | 2026-10-03 | 6 | 1 | 1 | 5 | 2 | 1 |
+| last180d | 2026-07-05 | 6 | 1 | 2 | 5 | 2 | 1 |
+| 360d | 2026-01-06 | 6 | 1 | 3 | 6 | 2 | 2 |
+| last720d | 2025-01-11 | 6 | 1 | 5 | 8 | 7 | 2 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for cgdb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:45:03Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:11:18Z._
